@@ -1,0 +1,27 @@
+{
+  "configurations" : [
+    {
+      "id" : "4F7ACC73-04D7-4DA3-9FD3-3A14F0AE59DB",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false,
+    "locationScenario" : {
+      "identifier" : "San Francisco, CA, USA",
+      "referenceType" : "built-in"
+    },
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:FitQuest.xcodeproj",
+      "identifier" : "26E26C1D2FEFEFDD00407A5D",
+      "name" : "FitQuest"
+    }
+  },
+  "testTargets" : [
+
+  ],
+  "version" : 1
+}
